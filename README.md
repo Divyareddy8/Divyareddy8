@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Divya comp-Sci student at iiit bangalore
-- 👀 I’m trying to find balance between exploring and exploiting
+- 👀 I’m interested in Machine learning & software engineering
 - 📫 How to reach me: You can reach me via gmail at (divya040477@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/s-divya-455481270/).
 
 
